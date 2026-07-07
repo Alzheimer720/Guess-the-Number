@@ -1,0 +1,124 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    height: 100%;
+    background-color: #1a1a24;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    background-color: #242434;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    width: 380px;
+    text-align: center;
+}
+
+h1 {
+    color: #ff9f43;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    color: #a0a0b0;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#guessField {
+    padding: 12px;
+    border: 2px solid #3e3e56;
+    border-radius: 6px;
+    background-color: #1a1a24;
+    color: white;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+#guessField:focus {
+    outline: none;
+    border-color: #ff9f43;
+}
+
+#guessField:disabled {
+    background-color: #2e2e3e;
+    color: #707080;
+    cursor: not-allowed;
+}
+
+#subt {
+    padding: 12px;
+    background-color: #ff9f43;
+    color: #1a1a24;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#subt:hover {
+    background-color: #ffb167;
+}
+
+.resultParas {
+    text-align: left;
+    background-color: #1a1a24;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.resultParas p {
+    margin: 5px 0;
+    color: #b0b0c0;
+}
+
+.guesses, .lastResult {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.lowOrHi h2 {
+    font-size: 1.1rem;
+    margin-top: 15px;
+    text-align: center;
+    color: #10ac84; /* Success green look */
+}
+
+/* Dynamically injected Start New Game button matching your code structure */
+.button {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#newGame {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #10ac84;
+    color: white;
+    font-size: 1rem;
+    border-radius: 6px;
+    margin: 0;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#newGame:hover {
+    background-color: #1dd1a1;
+}
